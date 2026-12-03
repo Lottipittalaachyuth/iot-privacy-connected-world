@@ -19,3 +19,7 @@ flowchart LR
 | Sharing | Users can lose control over third-party access | Make sharing opt-in and provide a way to revoke access |
 
 The case study examines how these controls apply to home devices and applications. The portfolio write-up also discusses anonymization, differential privacy, and federated learning as design options. This repository contains the design analysis and case-study summary. It includes no deployed device code or experimental results.
+
+## Project documents
+
+- [Original IoT chapter, converted from the graduate portfolio](docs/research-report.md)
