@@ -1,4 +1,4 @@
-# Securing Our Connected World: Privacy Concerns in IoT
+# IoT Privacy Risk Analysis for Smart Homes
 
 An academic privacy analysis of connected devices, using a smart-home case study. The project follows device data from collection through sharing and maps privacy risks to defensive design controls.
 
